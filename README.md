@@ -12,7 +12,7 @@ My work includes product strategy, UX and interface design, frontend development
 
 ## Background
 
-Previously, I worked at Squarespace and LifeLock, and have consulted with both smaller companies and established brands. My experience spans startups, acquisitions, mature product organizations, and independently built products. That range has made me comfortable moving between product strategy, design, and hands-on implementation.
+Previously, I worked at Squarespace and LifeLock, and have consulted with both smaller companies and established brands. My experience spans startups, acquisitions, mature product organizations, and independently built products.
 
 ## Elsewhere
 
