@@ -1,24 +1,15 @@
 # Hi, I’m Ben 👋
 
-I design and build digital products, with a focus on SaaS, complex workflows, and experiences that feel clear and effortless.
+I design and build digital products, with a focus on SaaS and complex workflows.
 
-My work spans product strategy, interaction design, product systems, and frontend development.
+I co-founded [Breely](https://breely.com), a scheduling platform for service businesses. Before that, I spent six years leading design at Acuity Scheduling through its acquisition by Squarespace, led design and engineering at Kadenwood, and started my career in digital marketing and customer acquisition at LifeLock.
 
-## Current work
-
-I’m currently building [Breely](https://breely.com), a scheduling and business management platform for service-based businesses.
-
-My work includes product strategy, UX and interface design, frontend development, positioning, onboarding, and the operational details involved in growing a SaaS product.
-
-## Background
-
-Previously, I worked at Squarespace and LifeLock, and have consulted with both smaller companies and established brands. My experience spans startups, acquisitions, mature product organizations, and independently built products.
+Most of my work lives in private company and client repos, so what's public here is only a small slice.
 
 ## Elsewhere
 
 - [Website](https://benrabicoff.com)
 - [LinkedIn](https://linkedin.com/in/benrabicoff)
-
 
 <!--
 **benrabicoff/benrabicoff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
